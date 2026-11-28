@@ -1,0 +1,8 @@
+streamlit==1.67.0
+pandas==2.3.3
+numpy==2.5.5
+plotly==7.2.0
+matplotlib==3.11.2
+mplsoccer==1.8.1
+statsbombpy==1.22.0
+pytest==9.2.0

@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+.local/
+.venv/
+football_env/
+.streamlit/secrets.toml
+.env
+match_*_*.csv
